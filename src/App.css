@@ -12,15 +12,27 @@ a {
   display: inline-block;
   text-decoration: none;
 }
+:root {
+  --co01: #a55252;
+  --co02: #f6f5f0;
+  --co03: #0a0a0a;
+}
 body {
   background-color: antiquewhite;
+  color: var(--co03);
 }
 .board {
-  width: 80%;
-  margin: 50px auto;
-  text-align: center;
+  .wrap {
+    width: 80%;
+    margin: 50px auto;
+    text-align: center;
+  }
   h2 {
     margin-bottom: 30px;
+    text-align: left;
+    padding-bottom: 10px;
+    border-bottom: 3px solid var(--co01);
+    color: var(--co01);
   }
   h3 {
     font-size: 1.1rem;
@@ -68,7 +80,7 @@ body {
       width: 30px;
       height: 30px;
       border-radius: 10px 0 0 0;
-      background-color: brown;
+      background-color: var(--co01);
       color: #fff;
     }
   }
@@ -103,7 +115,7 @@ body {
         color: #aaa;
       }
       p:last-child {
-        color: #a55252;
+        color: var(--co01);
       }
     }
   }
@@ -126,7 +138,7 @@ body {
   h2 {
     font-size: 4rem;
     font-weight: 800;
-    color: #a55252;
+    color: var(--co01);
     position: absolute;
     top: 50%;
     left: 50%;

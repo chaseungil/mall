@@ -3,7 +3,6 @@ import { Routes, Route, Link } from "react-router-dom";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "./App.css";
 
-import Visual from "./com/Visual";
 import ProductAll from "./com/ProductAll";
 import Gi from "./com/Gi";
 import Nogi from "./com/Nogi";
@@ -31,7 +30,7 @@ function App() {
           </Nav>
         </Container>
       </Navbar>
-      <Visual />
+
       <div className="board">
         <Routes>
           <Route path="/" element={<ProductAll />}></Route>
