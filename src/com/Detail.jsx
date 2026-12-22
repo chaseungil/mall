@@ -2,7 +2,7 @@ import products from "../products";
 import { useParams } from "react-router-dom";
 import { Routes, Route, Link } from "react-router-dom";
 
-function Detail() {
+function Detail({ category }) {
   const { id } = useParams();
   const result = products.find((item) => {
     return item.id == id;
@@ -12,7 +12,7 @@ function Detail() {
     <>
       <h2>세부 설명</h2>
       <div className="des">
-        <Link className="des_img" to="/">
+        <Link className="des_img" to={`/${category}`}>
           <img src={result.images} />
         </Link>
         <div className="des_txt">

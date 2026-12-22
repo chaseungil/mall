@@ -1,4 +1,4 @@
-// import { useState } from "react";
+import { useState } from "react";
 import { Routes, Route, Link } from "react-router-dom";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "./App.css";
@@ -11,7 +11,7 @@ import Detail from "./com/Detail";
 import { Container, Nav, Navbar } from "react-bootstrap";
 
 function App() {
-  // const [count, setCount] = useState(0);
+  const [page, setPage] = useState("전체");
 
   return (
     <>
@@ -21,10 +21,22 @@ function App() {
             GRIP & FLOW
           </Navbar.Brand>
           <Nav className="me-auto">
-            <Nav.Link as={Link} to="/gi">
+            <Nav.Link
+              as={Link}
+              to="/gi"
+              onClick={() => {
+                setPage("gi");
+              }}
+            >
               GI (도복)
             </Nav.Link>
-            <Nav.Link as={Link} to="/nogi">
+            <Nav.Link
+              as={Link}
+              to="/nogi"
+              onClick={() => {
+                setPage("nogi");
+              }}
+            >
               NO-GI (래쉬가드)
             </Nav.Link>
           </Nav>
@@ -36,7 +48,10 @@ function App() {
           <Route path="/" element={<ProductAll />}></Route>
           <Route path="/gi" element={<Gi />}></Route>
           <Route path="/nogi" element={<Nogi />}></Route>
-          <Route path="/detail/:id" element={<Detail />}></Route>
+          <Route
+            path="/detail/:id"
+            element={<Detail category={page} />}
+          ></Route>
         </Routes>
       </div>
     </>

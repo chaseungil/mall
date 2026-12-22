@@ -5,7 +5,6 @@ import "swiper/css";
 import "swiper/css/pagination";
 // import required modules
 import { Pagination } from "swiper/modules";
-import { CardText } from "react-bootstrap";
 
 const main = [
   "../images/visual01.jpeg",
