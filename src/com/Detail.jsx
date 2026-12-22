@@ -21,6 +21,8 @@ function Detail() {
           <p>중량 : {result.gsm}g</p>
           <p>
             <del>{result.price}원</del>
+          </p>
+          <p>
             <span> 회원가</span>
             {result.price * 0.9}원
           </p>
