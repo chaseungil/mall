@@ -4,7 +4,7 @@ import Visual from "./Visual.jsx";
 function ProductAll() {
   return (
     <>
-      <Visual />
+      <Visual category={"main"} />
       <div className="wrap">
         <h2>전체상품</h2>
         <List category="전체" />
