@@ -4,7 +4,7 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 import "swiper/css/pagination";
 // import required modules
-import { Pagination } from "swiper/modules";
+import { Autoplay, Pagination, Navigation } from "swiper/modules";
 
 const main = [
   "../images/visual01.jpeg",
@@ -25,24 +25,30 @@ const nogi = [
 ];
 
 function Visual({ category }) {
-  let result;
-  if (category == "main") {
-    result = main;
-  } else if (category == "gi") {
-    result = gi;
-  } else if (category == "nogi") {
-    result = nogi;
-  }
+  let result =
+    category == "main"
+      ? main
+      : category == "gi"
+        ? gi
+        : category == "nogi"
+          ? nogi
+          : result;
 
   return (
     <>
       <Swiper
-        slidesPerView={1}
         spaceBetween={0}
+        centeredSlides={true}
+        loop={true}
+        autoplay={{
+          delay: 2500,
+          disableOnInteraction: false,
+        }}
         pagination={{
           clickable: true,
         }}
-        modules={[Pagination]}
+        navigation={false}
+        modules={[Autoplay, Pagination, Navigation]}
         className="mySwiper"
       >
         {result.map((item, i) => {

@@ -5,8 +5,8 @@ function Gi() {
   return (
     <>
       <Visual category={"gi"} />
+      <h2>GI (도복)</h2>
       <div className="wrap">
-        <h2>GI (도복)</h2>
         <List category="gi" />
       </div>
     </>

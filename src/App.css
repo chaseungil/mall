@@ -21,6 +21,14 @@ body {
   background-color: antiquewhite;
   color: var(--co03);
 }
+.header {
+  .logo {
+    font-size: 1.5rem;
+  }
+  .me-auto {
+    font-size: 1.3rem;
+  }
+}
 .board {
   .wrap {
     width: 80%;
@@ -28,11 +36,11 @@ body {
     text-align: center;
   }
   h2 {
-    margin-bottom: 30px;
     text-align: left;
     padding-bottom: 10px;
     border-bottom: 3px solid var(--co01);
     color: var(--co01);
+    padding: 20px 50px;
   }
   h3 {
     font-size: 1.1rem;
@@ -86,7 +94,7 @@ body {
   }
   .des {
     width: 80%;
-    margin: 0px auto;
+    margin: 50px auto;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -98,6 +106,8 @@ body {
       border-radius: 20px;
       img {
         width: 100%;
+        aspect-ratio: 1/1.2;
+        object-fit: cover;
         box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
         transition: 0.8s;
         &:hover {
@@ -108,14 +118,73 @@ body {
     .des_txt {
       width: 50%;
       span {
-        font-size: 0.8rem;
+        font-size: 1.3rem;
         color: red;
+        font-weight: bold;
       }
-      p:nth-of-type(3) {
+      p {
+        margin: 0px;
+      }
+      del {
         color: #aaa;
+        margin-right: 10px;
       }
-      p:last-child {
-        color: var(--co01);
+      .inf {
+        border-top: 1px solid #ccc;
+        margin: 10px 0px;
+        padding: 10px 0px;
+        ul {
+          color: #555;
+          display: flex;
+          gap: 30px;
+          padding: 0px;
+        }
+        ul:nth-of-type(1) {
+          li:nth-of-type(2) {
+            font-weight: bold;
+            p:nth-of-type(1) {
+              color: rgb(17, 179, 17);
+            }
+            p:nth-of-type(2) {
+              color: #111;
+            }
+          }
+        }
+        ul:nth-of-type(3) {
+          border-top: 1px solid #ccc;
+          padding: 10px 0px;
+        }
+      }
+    }
+  }
+  h4 {
+    width: 80%;
+    margin: 50px auto;
+    color: var(--co01);
+  }
+}
+
+@media (max-width: 1000px) {
+  .board {
+    h3 {
+      font-size: 1rem;
+    }
+    .list {
+      p {
+        font-size: 0.8rem;
+        span {
+          font-size: 0.5rem;
+        }
+      }
+      .membership {
+        font-size: 0.7rem;
+      }
+    }
+    .des {
+      .des_txt {
+        span {
+          font-size: 0.7rem;
+        }
       }
     }
   }
@@ -128,21 +197,10 @@ body {
 }
 .swiper-slide {
   width: 100%;
-  position: relative;
   img {
     display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
-  }
-  h2 {
-    font-size: 4rem;
-    font-weight: 800;
-    color: var(--co01);
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    /* transform: translate(-50%, -50%); */
-    transform: translate(-50%, -50%);
   }
 }

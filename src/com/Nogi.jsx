@@ -5,8 +5,8 @@ function Nogi() {
   return (
     <>
       <Visual category={"nogi"} />
+      <h2>NOGI (래쉬가드)</h2>
       <div className="wrap">
-        <h2>NOGI (래쉬가드)</h2>
         <List category="nogi" />
       </div>
     </>

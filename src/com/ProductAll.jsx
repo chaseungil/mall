@@ -5,8 +5,8 @@ function ProductAll() {
   return (
     <>
       <Visual category={"main"} />
+      <h2>전체상품</h2>
       <div className="wrap">
-        <h2>전체상품</h2>
         <List category="전체" />
       </div>
     </>

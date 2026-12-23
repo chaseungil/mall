@@ -11,13 +11,20 @@ import Detail from "./com/Detail";
 import { Container, Nav, Navbar } from "react-bootstrap";
 
 function App() {
-  const [page, setPage] = useState("전체");
+  const [page, setPage] = useState("");
 
   return (
     <>
-      <Navbar bg="dark" data-bs-theme="dark">
+      <Navbar bg="dark" data-bs-theme="dark" className="header">
         <Container>
-          <Navbar.Brand as={Link} to="/">
+          <Navbar.Brand
+            className="logo"
+            as={Link}
+            to="/"
+            onClick={() => {
+              setPage("");
+            }}
+          >
             GRIP & FLOW
           </Navbar.Brand>
           <Nav className="me-auto">
