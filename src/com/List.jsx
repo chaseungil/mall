@@ -18,7 +18,7 @@ function List({ category }) {
       {result.map((item, i) => {
         return (
           <li key={i}>
-            <Link to={`/detail/${item.id}`}>
+            <Link to={`/detail/${item.id}`} className="imgBox">
               <img src={item.images} />
             </Link>
             <h3>{item.name}</h3>

@@ -7,6 +7,7 @@ import ProductAll from "./com/ProductAll";
 import Gi from "./com/Gi";
 import Nogi from "./com/Nogi";
 import Detail from "./com/Detail";
+import Footer from "./com/Footer";
 
 import { Container, Nav, Navbar } from "react-bootstrap";
 
@@ -49,7 +50,6 @@ function App() {
           </Nav>
         </Container>
       </Navbar>
-
       <div className="board">
         <Routes>
           <Route path="/" element={<ProductAll />}></Route>
@@ -61,6 +61,7 @@ function App() {
           ></Route>
         </Routes>
       </div>
+      <Footer />
     </>
   );
 }

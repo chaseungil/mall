@@ -10,6 +10,7 @@ function Detail({ category }) {
   const result = products.find((item) => {
     return item.id == id;
   });
+  console.log(products[1].stock.A0);
   return (
     <>
       <h2>세부 설명</h2>
@@ -64,9 +65,11 @@ function Detail({ category }) {
                 사이즈선택(필수)
               </Dropdown.Toggle>
               <Dropdown.Menu>
-                {result.sizes.map((item) => {
+                {result.sizes.map((item, i) => {
                   return (
-                    <Dropdown.Item href="#/action-1">{item}</Dropdown.Item>
+                    <Dropdown.Item key={i} href="#/action-1">
+                      {item} ({result.stock[item]}개 남음)
+                    </Dropdown.Item>
                   );
                 })}
               </Dropdown.Menu>
