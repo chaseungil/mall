@@ -7,6 +7,6 @@ const info = {
   ship2: "내일 도착",
   ship3: "15:00까지 결제 시 내일 도착",
   ship4: 3000,
-  ship4: 50000,
+  ship5: 50000,
 };
 export default info;

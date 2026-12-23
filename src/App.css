@@ -117,17 +117,19 @@ body {
     }
     .des_txt {
       width: 50%;
-      span {
-        font-size: 1.3rem;
-        color: red;
-        font-weight: bold;
-      }
-      p {
-        margin: 0px;
-      }
-      del {
-        color: #aaa;
-        margin-right: 10px;
+      .title {
+        p {
+          margin: 0px;
+        }
+        span {
+          font-size: 1.3rem;
+          color: red;
+          font-weight: bold;
+        }
+        del {
+          color: #aaa;
+          margin-right: 10px;
+        }
       }
       .inf {
         border-top: 1px solid #ccc;
@@ -153,7 +155,17 @@ body {
         ul:nth-of-type(3) {
           border-top: 1px solid #ccc;
           padding: 10px 0px;
+          p:nth-of-type(1) {
+            color: rgb(17, 179, 17);
+            span {
+              font-weight: bold;
+            }
+          }
         }
+      }
+      .dbox {
+        background-color: var(--co01);
+        border: none;
       }
     }
   }

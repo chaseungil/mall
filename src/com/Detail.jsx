@@ -1,6 +1,7 @@
 import products from "../products";
 import { useParams } from "react-router-dom";
 import { Routes, Route, Link } from "react-router-dom";
+import Dropdown from "react-bootstrap/Dropdown";
 
 import info from "../info.js";
 
@@ -17,15 +18,17 @@ function Detail({ category }) {
           <img src={result.images} />
         </Link>
         <div className="des_txt">
-          <h3> {result.name}</h3>
-          <p>
-            컬러 : {result.color} 중량 : {result.gsm}g
-          </p>
-          <p>
-            <del>{result.price}원</del>
-            회원가 10%
-            <span> {result.price * 0.9}원</span>
-          </p>
+          <div className="title">
+            <h3> {result.name}</h3>
+            <p>
+              컬러 : {result.color} 중량 : {result.gsm}g
+            </p>
+            <p>
+              <del>{result.price}원</del>
+              회원가 10%
+              <span> {result.price * 0.9}원</span>
+            </p>
+          </div>
           <div className="inf">
             <ul>
               <li>적립</li>
@@ -44,14 +47,30 @@ function Detail({ category }) {
               <li>배송</li>
               <li>
                 <p>
-                  {info.ship}ㆍ{info.ship2}
+                  <span>{info.ship}</span>ㆍ{info.ship2}
                 </p>
                 <p>{info.ship3}</p>
                 <p>
-                  배송비 {info.ship3}원({info.ship4}원 이상 무료)
+                  배송비 {info.ship4}원({info.ship5}원 이상 무료)
                 </p>
               </li>
             </ul>
+            <Dropdown>
+              <Dropdown.Toggle
+                variant="success"
+                id="dropdown-basic"
+                className="dbox"
+              >
+                사이즈선택(필수)
+              </Dropdown.Toggle>
+              <Dropdown.Menu>
+                {result.sizes.map((item) => {
+                  return (
+                    <Dropdown.Item href="#/action-1">{item}</Dropdown.Item>
+                  );
+                })}
+              </Dropdown.Menu>
+            </Dropdown>
           </div>
         </div>
       </div>
