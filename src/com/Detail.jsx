@@ -32,7 +32,7 @@ function Detail({ category }) {
           <div className="title">
             <h3> {result.name}</h3>
             <p>
-              컬러 : {result.color} 중량 : {result.gsm}g
+              컬러 : {result.color} 중량(g) : {result.gsm}
             </p>
             <p>
               <del>{result.price.toLocaleString()}원</del>

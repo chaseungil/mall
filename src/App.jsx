@@ -17,7 +17,7 @@ function App() {
   return (
     <>
       <Navbar bg="dark" data-bs-theme="dark" className="header">
-        <Container>
+        <Container className="container">
           <Navbar.Brand
             className="logo"
             as={Link}
@@ -26,10 +26,13 @@ function App() {
               setPage("");
             }}
           >
-            GRIP & FLOW
+            <h1>
+              <img src="/images/logo02.png" alt="logo" />
+            </h1>
           </Navbar.Brand>
           <Nav className="me-auto">
             <Nav.Link
+              className="gnb"
               as={Link}
               to="/gi"
               onClick={() => {
@@ -39,6 +42,7 @@ function App() {
               GI (도복)
             </Nav.Link>
             <Nav.Link
+              className="gnb"
               as={Link}
               to="/nogi"
               onClick={() => {

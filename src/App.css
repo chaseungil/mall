@@ -23,11 +23,31 @@ body {
   color: var(--co03);
 }
 .header {
+  height: 80px;
+  .container {
+    height: 100%;
+  }
   .logo {
-    font-size: 1.5rem;
+    h1 {
+      width: 100px;
+      height: 100%;
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
   }
   .me-auto {
-    font-size: 1.3rem;
+    font-size: 1.5rem;
+    .gnb {
+      margin-right: 30px;
+      color: var(--co02);
+      font-weight: 800;
+      &:hover {
+        color: var(--co01);
+      }
+    }
   }
 }
 .banner {
@@ -277,7 +297,7 @@ body {
           gap: 50px;
           font-weight: bold;
           button {
-            background-color: tomato;
+            background-color: var(--co01);
             color: var(--co02);
             display: block;
             width: 50%;
@@ -296,7 +316,7 @@ body {
   h4 {
     width: 80%;
     margin: 50px auto;
-    color: var(--co01);
+    color: var(--co04);
   }
 }
 
