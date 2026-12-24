@@ -11,7 +11,7 @@ import info from "../info.js";
 
 function Detail({ category }) {
   const [size, setSize] = useState("사이즈선택");
-  const [qty, setQty] = useState(1);
+  const [qty, setQty] = useState(0);
 
   const { id } = useParams();
   const result = products.find((item) => {
@@ -70,6 +70,7 @@ function Detail({ category }) {
             <Dropdown
               onSelect={(value) => {
                 setSize(value);
+                setQty(1);
               }}
             >
               <Dropdown.Toggle
@@ -95,7 +96,7 @@ function Detail({ category }) {
                 <div className="count">
                   <button
                     onClick={() => {
-                      setQty(Math.max(1, qty - 1));
+                      setQty(Math.max(0, qty - 1));
                     }}
                   >
                     -
@@ -111,7 +112,7 @@ function Detail({ category }) {
                     +
                   </button>
                 </div>
-                <strong>{discnt.toLocaleString()}원</strong>
+                <strong>가격 {discnt.toLocaleString()}원</strong>
               </div>
               <div className="total">
                 <p>
@@ -124,7 +125,7 @@ function Detail({ category }) {
               <button
                 className="close"
                 onClick={() => {
-                  setQty(1);
+                  setQty(0);
                   setSize("사이즈선택");
                 }}
               >

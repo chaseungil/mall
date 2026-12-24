@@ -1,18 +1,8 @@
-import products from "../products";
 import { Routes, Route, Link } from "react-router-dom";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faTruck } from "@fortawesome/free-regular-svg-icons";
 
-function List({ category }) {
-  let result;
-  if (category === "전체") {
-    result = products;
-  } else {
-    result = products.filter((item) => {
-      return item.category == category;
-    });
-  }
-
+function List({ result }) {
   return (
     <ul className="list">
       {result.map((item, i) => {

@@ -1,3 +1,4 @@
+import products from "../products";
 import List from "./List.jsx";
 import Visual from "./Visual.jsx";
 import Best from "./Best.jsx";
@@ -13,7 +14,8 @@ function ProductAll() {
   const total = banner.length;
   const random = Math.floor(Math.random() * total);
 
-  console.log(random);
+  let result = products;
+
   return (
     <>
       <Visual category={"main"} />
@@ -24,7 +26,7 @@ function ProductAll() {
 
       <h2>전체상품</h2>
       <div className="wrap">
-        <List category="전체" />
+        <List result={result} />
       </div>
     </>
   );
