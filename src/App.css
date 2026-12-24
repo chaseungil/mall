@@ -30,6 +30,13 @@ body {
     font-size: 1.3rem;
   }
 }
+.banner {
+  width: 80%;
+  margin: 30px auto;
+  img {
+    width: 100%;
+  }
+}
 .board {
   .wrap {
     width: 80%;
@@ -37,11 +44,13 @@ body {
     text-align: center;
   }
   h2 {
+    width: 80%;
     text-align: center;
-    padding-bottom: 10px;
+    margin: 50px auto;
+    padding-bottom: 50px;
     border-bottom: 3px solid var(--co01);
     color: var(--co01);
-    padding: 20px 50px;
+    font-weight: 800;
   }
   h3 {
     font-size: 1.1rem;
@@ -52,9 +61,12 @@ body {
     text-overflow: ellipsis;
   }
   .list {
+    width: 100%;
+    margin: 0px auto;
     display: flex;
     gap: 20px;
     flex-wrap: wrap;
+    padding: 0px;
     li {
       width: calc((100% - 60px) / 4);
       position: relative;
@@ -65,7 +77,6 @@ body {
     }
     img {
       width: 100%;
-
       transition: 0.8s;
       &:hover {
         transform: scale(1.2);
@@ -94,6 +105,29 @@ body {
       border-radius: 10px 0 0 0;
       background-color: var(--co01);
       color: #fff;
+    }
+  }
+  .bestMenu {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    li {
+      border: 1px solid var(--co01);
+      border-radius: 5px;
+      button {
+        background-color: transparent;
+        border: none;
+        color: var(--co01);
+        padding: 5px 10px;
+        &:hover {
+          background-color: var(--co01);
+          color: var(--co02);
+        }
+      }
+      .active {
+        background-color: var(--co01);
+        color: var(--co02);
+      }
     }
   }
   .des {
@@ -138,7 +172,7 @@ body {
       .inf {
         border-top: 1px solid #ccc;
         margin: 10px 0px;
-        padding: 10px 0px;
+        padding: 10px 0px 0px;
         ul {
           color: #555;
           display: flex;
@@ -167,9 +201,91 @@ body {
           }
         }
       }
-      .dbox {
-        background-color: var(--co01);
-        border: none;
+      .des_bottom {
+        .box {
+          width: 100%;
+          background-color: var(--co01);
+          border: none;
+          margin-bottom: 10px;
+        }
+        .box02 {
+          border: 1px solid #ccc;
+          border-radius: 10px;
+          position: relative;
+          overflow: hidden;
+          > p {
+            padding: 0px 20px;
+            margin-top: 10px;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+          }
+          .choice {
+            padding: 0px 20px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            .count {
+              border: 1px solid #ccc;
+              border-radius: 5px;
+              button {
+                width: 40px;
+                background-color: transparent;
+                border: none;
+                font-size: 1.5rem;
+                color: #555;
+              }
+              span {
+                width: 40px;
+                text-align: center;
+                display: inline-block;
+                font-size: 1.2rem;
+                border-left: 1px solid #ccc;
+                border-right: 1px solid #ccc;
+              }
+            }
+          }
+          .total {
+            background-color: var(--co02);
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            font-size: 1.1rem;
+            border-top: 1px solid #ccc;
+            span {
+              color: red;
+            }
+          }
+          .close {
+            background-color: transparent;
+            border: none;
+            color: #555;
+            font-size: 1.2rem;
+            font-weight: bold;
+            position: absolute;
+            top: 10px;
+            right: 10px;
+          }
+        }
+        .box03 {
+          margin-top: 10px;
+          display: flex;
+          gap: 50px;
+          font-weight: bold;
+          button {
+            background-color: tomato;
+            color: var(--co02);
+            display: block;
+            width: 50%;
+            text-align: center;
+            border-radius: 5px;
+            border: none;
+            padding: 10px 0px;
+            &:hover {
+              background-color: var(--co01);
+            }
+          }
+        }
       }
     }
   }
@@ -237,6 +353,10 @@ footer {
     margin: 0px auto;
     p {
       margin: 5px 0px;
+    }
+    span {
+      color: #aaa;
+      font-weight: bold;
     }
   }
 }
