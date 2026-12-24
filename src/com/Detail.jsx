@@ -12,6 +12,7 @@ import info from "../info.js";
 function Detail({ category }) {
   const [size, setSize] = useState("사이즈선택");
   const [qty, setQty] = useState(0);
+  const [vsl, setVsl] = useState("box02");
 
   const { id } = useParams();
   const result = products.find((item) => {
@@ -71,6 +72,7 @@ function Detail({ category }) {
               onSelect={(value) => {
                 setSize(value);
                 setQty(1);
+                setVsl("box02 on");
               }}
             >
               <Dropdown.Toggle
@@ -90,7 +92,7 @@ function Detail({ category }) {
                 })}
               </Dropdown.Menu>
             </Dropdown>
-            <div className="box02">
+            <div className={vsl}>
               <p>{size}</p>
               <div className="choice">
                 <div className="count">
@@ -127,6 +129,7 @@ function Detail({ category }) {
                 onClick={() => {
                   setQty(0);
                   setSize("사이즈선택");
+                  setVsl("box02");
                 }}
               >
                 X

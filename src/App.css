@@ -266,6 +266,10 @@ body {
             top: 10px;
             right: 10px;
           }
+          display: none;
+        }
+        .box02.on {
+          display: block;
         }
         .box03 {
           margin-top: 10px;
